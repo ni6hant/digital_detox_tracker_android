@@ -1,4 +1,28 @@
-*.tmp
-*.zip
+# Gradle / build
+.gradle/
+.kotlin/
+build/
+**/build/
+release/
+dist/
+*.apk
+*.aab
+*.log
+*.hprof
+
+# Local / secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE / OS
+.idea/
+*.iml
 .DS_Store
 Thumbs.db
+*.tmp
+*.zip
+
+# Agent scratch
+.agent/logs/

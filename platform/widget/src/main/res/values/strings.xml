@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label">Digital Detox</string>
+    <string name="widget_description">Time since your latest eligible digital video timer started.</string>
+    <string name="widget_start_a_timer">Start a timer</string>
+    <string name="widget_since">since %1$s</string>
+    <string name="widget_less_than_an_hour">Less than an hour</string>
+</resources>
