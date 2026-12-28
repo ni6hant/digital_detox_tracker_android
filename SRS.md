@@ -42,7 +42,7 @@ A single person on their own Android phone. Secondary: open-source contributors.
 | FR-023 | C | Milestone reminders, individually selectable: 1h, 6h, 12h, 1d, 3d, 7d, 14d, 30d, 60d, 90d, 6mo, 9mo, 1y, then yearly. | Each selected milestone fires at most once per streak. |
 | FR-024 | A | Recurring, milestone, achievement and daily-summary notifications can each be switched off globally. | A disabled kind is never posted; others are unaffected. |
 | FR-025 | R | Quiet hours, which may cross midnight. Default 22:00–08:00. | Events due inside them are delivered at the end, merged. |
-| FR-026 | R | Daily maximum (1–20, default 3) and merging of events due within 15 minutes. | The count of reminder notifications per local day never exceeds the maximum; surplus events are folded into a summary, not lost. |
+| FR-026 | R | Daily maximum (1–20, default 3) and merging of events due within 15 minutes. | The count of reminder notifications per local day never exceeds the maximum; surplus achievements and milestones are folded into a summary (§5.2). |
 | FR-027 | R | Optional daily summary at a chosen time, off by default. | One notification listing active streaks. |
 | FR-028 | R | Pause all, or one scope, until a chosen date. | Delivery resumes automatically; missed recurring events are not replayed. |
 | FR-029 | R | Preview a sample and send a test notification; show the next scheduled reminder per tracker. | Preview does not affect the daily maximum or logs. |
@@ -100,7 +100,7 @@ Master off means silence. Otherwise the most specific explicit setting wins: tra
 ### 5.2 Delivery
 - Timing is approximate. Target: within 15 minutes on an idle test phone; battery restrictions may delay more.
 - Priority: achievement, then milestone, then recurring. One overflow summary per day is allowed within the maximum (the last slot is reserved for it).
-- Surplus achievements and milestones go into that summary; surplus recurring messages are dropped.
+- All kinds count toward the maximum; test notifications do not. Surplus achievements and milestones go into that summary, or the next day's if it was already sent; surplus recurring messages are dropped.
 - An event identity (tracker, streak, kind, scheduled time) prevents duplicates.
 - Late events are recomputed from current data; a reset cancels the old streak's events.
 
